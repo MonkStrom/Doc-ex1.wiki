@@ -4,11 +4,11 @@ In class exercise for documentation. 9/22/15
 
 CSCI-2961
 
-mkdir Test; <-- Makes a new directory called Test
+_mkdir Test;_ <-- Makes a new directory called Test
 
-cd Test; <-- Moves to directory (Test)
+_cd Test;_ <-- Moves to directory (Test)
 
-xxd moorthy.jpg <-- Not sure
+_xxd moorthy.jpg_ <-- Not sure
 
 
 Questions
